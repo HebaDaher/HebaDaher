@@ -24,9 +24,15 @@ I build systems that people can trust: AI whose decisions can be checked and re-
 | **Independent Set** | NP-completeness proof (Vertex Cover ≤ₚ IS), greedy vs brute-force visualizer and benchmark. | [Repo](https://github.com/HebaDaher/independentset) · [Live](https://hebadaher.github.io/independentset/) |
 | **0/1 Knapsack Visualizer** | Animated dynamic-programming table, traceback and greedy counterexample. | [Repo](https://github.com/HebaDaher/01knapsack) · [Live](https://hebadaher.github.io/01knapsack/) |
 
+###  Team projects
+
+| Project | What it is | My part | Link |
+|---|---|---|---|
+| **Configurable FSM in VHDL** (BCS 307 Digital Systems) | A configurable, ROM-driven finite-state-machine core with a pipelined design, shared by four controllers (traffic light, vending machine, elevator, serial protocol), plus a testbench suite and a Python simulation runner. | Vending-machine controller and its testbench, traffic-light testbench, configuration ROM entries | [Repo](https://github.com/raafehmd/BCS-307-Digital-Systems-Project) |
+
 ###  Tools I use
 
-Python · JavaScript / Node.js · SQL (PostgreSQL, SQLite) · Prolog · Flask · HTML/CSS · Git · UML · Figma
+Python · JavaScript / Node.js · SQL (PostgreSQL, SQLite) · Prolog · VHDL · Flask · HTML/CSS · Git · UML · Figma
 
 ###  Goal
 
