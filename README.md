@@ -1,6 +1,6 @@
 ## Hi, I'm Heba Daher 
 
-Final-year Computer Science student at **Canadian University Dubai** · CGPA **3.86 / 4.00** · Expected graduation **May 2027**
+Final-year Computer Science student at **Canadian University Dubai** · Expected graduation **May 2027**
 
 I build systems that people can trust: AI whose decisions can be checked and re-run, software that real businesses rely on every day, and interactive tools that make hard algorithms easy to understand.
 
