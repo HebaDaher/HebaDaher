@@ -29,10 +29,11 @@ I build systems that people can trust: AI whose decisions can be checked and re-
 | Project | What it is | My part | Link |
 |---|---|---|---|
 | **Configurable FSM in VHDL** (BCS 307 Digital Systems) | A configurable, ROM-driven finite-state-machine core with a pipelined design, shared by four controllers (traffic light, vending machine, elevator, serial protocol), plus a testbench suite and a Python simulation runner. | Vending-machine controller and its testbench, traffic-light testbench, configuration ROM entries | [Repo](https://github.com/raafehmd/BCS-307-Digital-Systems-Project) |
+| **StreamVault** (Database course, Spring 2026) | A content streaming and analytics web app: Java Servlets and JSP, MySQL for users, content and subscriptions, and MongoDB for viewing analytics with an admin dashboard. Original repository by Sara Ammar. | Contributor | [Repo](https://github.com/HebaDaher/StreamVault) · [Original](https://github.com/saraammarhusham/StreamVault_Phase4) |
 
 ###  Tools I use
 
-Python · JavaScript / Node.js · SQL (PostgreSQL, SQLite) · Prolog · VHDL · Flask · HTML/CSS · Git · UML · Figma
+Python · JavaScript / Node.js · SQL (PostgreSQL, SQLite) · Prolog · VHDL · Java (Servlets, JSP) · MongoDB · Flask · HTML/CSS · Git · UML · Figma
 
 ###  Goal
 
